@@ -1,0 +1,11 @@
+# Exclude oversized video (>100 MB GitHub limit; hosted on YouTube)
+*.mp4
+*.mov
+*.avi
+
+# OS & temporary office lock files
+.DS_Store
+Thumbs.db
+~$*.pptx
+~$*.docx
+~$*.xlsx
