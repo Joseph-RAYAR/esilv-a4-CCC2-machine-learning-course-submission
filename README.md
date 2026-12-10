@@ -6,6 +6,7 @@
 
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Joseph--RAYAR-181717?style=for-the-badge&logo=github)](https://github.com/Joseph-RAYAR)
 [![Final ML Project Repo](https://img.shields.io/badge/Final_Project_Code-machine--learning--project-1A56DB?style=for-the-badge&logo=github)](https://github.com/Joseph-RAYAR/machine-learning-project)
+[![PhishGuard AI Web App](https://img.shields.io/badge/PhishGuard_AI-Live_Scanner_Code-0F766E?style=for-the-badge&logo=fastapi)](https://github.com/Joseph-RAYAR/machine-learning-project/tree/main/web_app)
 [![Watch Presentation](https://img.shields.io/badge/Play_Presentation-josephrayar.me-0EA5B0?style=for-the-badge&logo=googlechrome)](https://www.josephrayar.me/esliv/ML/hackathon_presentation_video)
 [![Kaggle Leaderboard](https://img.shields.io/badge/Bobathon-Kaggle_Leaderboard-20BEFF?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/competitions/bobathon-esilv/leaderboard)
 
@@ -89,7 +90,7 @@ flowchart LR
 
 - **Project Title:** *Automated Phishing URL & Malicious Domain Detection Using Lexical, Structural, and Webpage Telemetry* (PhiUSIIL Dataset — `235,795` URLs)
 - **Team Members:** **Joseph RAYAR** & **Dhruvi Yogeshbhai MISTRY**
-- **Full Source Code, Live Web App (`PhishGuard AI`) & Reproducible Pipeline:**  
+- **Full Source Code, Live Web App ([`PhishGuard AI`](https://github.com/Joseph-RAYAR/machine-learning-project/tree/main/web_app)) & Reproducible Pipeline:**  
   👉 **[`github.com/Joseph-RAYAR/machine-learning-project`](https://github.com/Joseph-RAYAR/machine-learning-project)**
 
 | Step | Weight | Deliverable Description | Submission File(s) |
