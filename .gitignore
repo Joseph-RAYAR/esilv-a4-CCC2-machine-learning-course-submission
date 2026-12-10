@@ -1,4 +1,4 @@
-# Exclude oversized video (>100 MB GitHub limit; hosted on YouTube)
+# Exclude oversized video (>100 MB GitHub limit; hosted on josephrayar.me)
 *.mp4
 *.mov
 *.avi

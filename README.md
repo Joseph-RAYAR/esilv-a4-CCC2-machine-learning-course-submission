@@ -5,9 +5,8 @@
 **Cybersecurity & Cloud Computing (CCC2) · Academic Year 2026–2027**
 
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Joseph--RAYAR-181717?style=for-the-badge&logo=github)](https://github.com/Joseph-RAYAR)
-[![Final ML Project Repo](https://img.shields.io/badge/Final_Project_Code-machine--learning--project-6B1D45?style=for-the-badge&logo=github)](https://github.com/Joseph-RAYAR/machine-learning-project)
-[![Hackathon Video](https://img.shields.io/badge/Watch_Demo-YouTube-FF0000?style=for-the-badge&logo=youtube)](https://youtu.be/VcVxIaglQhk)
-[![Inline Site Player](https://img.shields.io/badge/Play_Inline-josephrayar.me-6B1D45?style=for-the-badge&logo=googlechrome)](https://www.josephrayar.me/esliv/ML/hackathon_presentation_video)
+[![Final ML Project Repo](https://img.shields.io/badge/Final_Project_Code-machine--learning--project-1A56DB?style=for-the-badge&logo=github)](https://github.com/Joseph-RAYAR/machine-learning-project)
+[![Watch Presentation](https://img.shields.io/badge/Play_Presentation-josephrayar.me-0EA5B0?style=for-the-badge&logo=googlechrome)](https://www.josephrayar.me/esliv/ML/hackathon_presentation_video)
 [![Kaggle Leaderboard](https://img.shields.io/badge/Bobathon-Kaggle_Leaderboard-20BEFF?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/competitions/bobathon-esilv/leaderboard)
 
 </div>
@@ -31,7 +30,7 @@ flowchart LR
         direction TB
         H1["Team: the_outliers"] --> H2["Certificates: Lesson 1 & Lesson 2"]
         H2 --> H3["Pipeline Code: src/parkinsons"]
-        H3 --> H4["Demo Video (YouTube) + Kaggle Leaderboard"]
+        H3 --> H4["Presentation Video (josephrayar.me) + Kaggle Leaderboard"]
     end
 
     subgraph PROJ["3. Final ML Project (4 Steps)"]
@@ -53,15 +52,13 @@ flowchart LR
 - **Kaggle Competition Leaderboard:** [Bobathon ESILV Leaderboard](https://www.kaggle.com/competitions/bobathon-esilv/leaderboard)
 - **Domain / Task:** Machine learning pipeline (`src/parkinsons`) & skore/Bobathon hackathon engineering workflow.
 
-### Watch Presentation Video (Click to Play on YouTube)
+### Watch Presentation Video
 
-> **Note:** Because the recorded hackathon presentation (`ESILV_A4_BOBATHON-VIDEO_...mp4`) is `303.5 MB` (exceeding GitHub's `100 MB` single-file limit), it is hosted externally on YouTube. Click the preview below to watch it directly:
+> **Note:** Because the recorded hackathon presentation (`ESILV_A4_BOBATHON-VIDEO_...mp4`) is `303.5 MB` (exceeding GitHub's `100 MB` single-file limit), it is hosted on the portfolio site. Click below to watch it directly at [`josephrayar.me/esliv/ML/hackathon_presentation_video`](https://www.josephrayar.me/esliv/ML/hackathon_presentation_video):
 
 <div align="center">
 
-[![Watch Bobathon Presentation on YouTube](https://img.youtube.com/vi/VcVxIaglQhk/hqdefault.jpg)](https://youtu.be/VcVxIaglQhk)
-
-**[▶ Play Hackathon Presentation on YouTube (`https://youtu.be/VcVxIaglQhk`)](https://youtu.be/VcVxIaglQhk)** · **[🌐 Play Directly Inside Portfolio Site (`josephrayar.me/esliv/ML/hackathon_presentation_video`)](https://www.josephrayar.me/esliv/ML/hackathon_presentation_video)**
+[![Watch Bobathon Presentation on josephrayar.me](assets/hackathon_video_card.svg)](https://www.josephrayar.me/esliv/ML/hackathon_presentation_video)
 
 </div>
 
@@ -71,7 +68,7 @@ flowchart LR
 | **Certification — Lesson 1** | [`ESILV_A4_CCC2_Lesson 1 Certificate.pdf`](Hackathon/Certification%20Lesson%201%20and%20Lesson%202/ESILV_A4_CCC2_Lesson%201%20Certificate.pdf) |
 | **Certification — Lesson 2** | [`ESILV_A4_CCC2_Lesson 2 Certificate.pdf`](Hackathon/Certification%20Lesson%201%20and%20Lesson%202/ESILV_A4_CCC2_Lesson%202%20Certificate.pdf) |
 | **Hackathon Source Code Archive** | [`ESILV_A4_CCC2_Bobathon-Code_...zip`](Hackathon/Code%20+%20Video%20Presentation/ESILV_A4_CCC2_Bobathon-Code_Joseph%20RAYAR,OLIVIA%20GHOUMO,%20Carol%20Maud%20Chiara%20MOUANGA%20COMLAN,%20Saurel%20SAGUO.zip) |
-| **Presentation Video (`303.5 MB`)** | [Watch on YouTube](https://youtu.be/VcVxIaglQhk) |
+| **Presentation Video (`303.5 MB`)** | [Watch on `josephrayar.me`](https://www.josephrayar.me/esliv/ML/hackathon_presentation_video) |
 
 ---
 
@@ -109,11 +106,12 @@ flowchart LR
 ```text
 ├── README.md
 ├── .gitignore
+├── assets/hackathon_video_card.svg              # Video preview card linking to josephrayar.me
 ├── Lab 2 ESILV_CCC2-Joseph_RAYAR.zip
 ├── Lab 1 to 6/                                  # Course lab notebooks (Labs 1-4, Lab 6; Lab 5 = project work)
 ├── Hackathon/
 │   ├── Certification Lesson 1 and Lesson 2/     # Course certificates (PDF)
-│   └── Code + Video Presentation/               # Hackathon code archive (video hosted on YouTube)
+│   └── Code + Video Presentation/               # Hackathon code archive (video hosted on josephrayar.me)
 └── Project Submissions/                         # All 4-step official ESILV project deliverables
 ```
 
@@ -123,4 +121,5 @@ flowchart LR
 
 - **Student:** **Joseph RAYAR** — ESILV A4 (Cybersecurity & Cloud Computing — CCC2)
 - **GitHub Profile:** [github.com/Joseph-RAYAR](https://github.com/Joseph-RAYAR)
+- **Portfolio Site:** [josephrayar.me](https://www.josephrayar.me)
 - **Final ML Project Repository:** [github.com/Joseph-RAYAR/machine-learning-project](https://github.com/Joseph-RAYAR/machine-learning-project)
