@@ -7,6 +7,7 @@
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Joseph--RAYAR-181717?style=for-the-badge&logo=github)](https://github.com/Joseph-RAYAR)
 [![Final ML Project Repo](https://img.shields.io/badge/Final_Project_Code-machine--learning--project-6B1D45?style=for-the-badge&logo=github)](https://github.com/Joseph-RAYAR/machine-learning-project)
 [![Hackathon Video](https://img.shields.io/badge/Watch_Demo-YouTube-FF0000?style=for-the-badge&logo=youtube)](https://youtu.be/VcVxIaglQhk)
+[![Inline Site Player](https://img.shields.io/badge/Play_Inline-josephrayar.me-6B1D45?style=for-the-badge&logo=googlechrome)](https://www.josephrayar.me/esliv/ML/hackathon_presentation_video)
 [![Kaggle Leaderboard](https://img.shields.io/badge/Bobathon-Kaggle_Leaderboard-20BEFF?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/competitions/bobathon-esilv/leaderboard)
 
 </div>
@@ -60,7 +61,7 @@ flowchart LR
 
 [![Watch Bobathon Presentation on YouTube](https://img.youtube.com/vi/VcVxIaglQhk/hqdefault.jpg)](https://youtu.be/VcVxIaglQhk)
 
-**[▶ Play Hackathon Presentation on YouTube (`https://youtu.be/VcVxIaglQhk`)](https://youtu.be/VcVxIaglQhk)**
+**[▶ Play Hackathon Presentation on YouTube (`https://youtu.be/VcVxIaglQhk`)](https://youtu.be/VcVxIaglQhk)** · **[🌐 Play Directly Inside Portfolio Site (`josephrayar.me/esliv/ML/hackathon_presentation_video`)](https://www.josephrayar.me/esliv/ML/hackathon_presentation_video)**
 
 </div>
 
