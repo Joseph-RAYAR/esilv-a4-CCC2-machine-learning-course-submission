@@ -59,7 +59,9 @@ flowchart LR
 
 <div align="center">
 
-[![Watch Bobathon Presentation on josephrayar.me](assets/hackathon_video_card.svg)](https://www.josephrayar.me/esliv/ML/hackathon_presentation_video)
+<a href="https://www.josephrayar.me/esliv/ML/hackathon_presentation_video">
+  <img src="assets/hackathon_video_thumbnail.jpg" alt="Watch Bobathon Presentation on josephrayar.me" width="760" />
+</a>
 
 </div>
 
@@ -107,7 +109,7 @@ flowchart LR
 ```text
 ├── README.md
 ├── .gitignore
-├── assets/hackathon_video_card.svg              # Video preview card linking to josephrayar.me
+├── assets/hackathon_video_thumbnail.jpg         # Video thumbnail linking to josephrayar.me
 ├── Lab 2 ESILV_CCC2-Joseph_RAYAR.zip
 ├── Lab 1 to 6/                                  # Course lab notebooks (Labs 1-4, Lab 6; Lab 5 = project work)
 ├── Hackathon/
