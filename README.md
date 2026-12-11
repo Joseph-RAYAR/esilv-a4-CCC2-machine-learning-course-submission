@@ -124,5 +124,4 @@ flowchart LR
 
 - **Student:** **Joseph RAYAR** — ESILV A4 (Cybersecurity & Cloud Computing — CCC2)
 - **GitHub Profile:** [github.com/Joseph-RAYAR](https://github.com/Joseph-RAYAR)
-- **Portfolio Site:** [josephrayar.me](https://www.josephrayar.me)
 - **Final ML Project Repository:** [github.com/Joseph-RAYAR/machine-learning-project](https://github.com/Joseph-RAYAR/machine-learning-project)
